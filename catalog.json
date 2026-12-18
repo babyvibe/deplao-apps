@@ -6,7 +6,7 @@
       "name": "Trợ lý AI trên máy",
       "repo": "babyvibe/local-ai-deplao-app",
       "summary": "Dùng ChatGPT hoặc Claude Code bạn đã có làm trợ lý AI cho Deplao, không cần API key.",
-      "author": "babyvibe", "category": "ai", "featured": true, "minDeplaoVersion": "26.11.3",
+      "author": "babyvibe", "category": "ai", "featured": true, "minDeplaoVersion": "26.12.2",
       "icon": "https://raw.githubusercontent.com/babyvibe/local-ai-deplao-app/main/icon.svg",
       "i18n": {
         "en": { "name": "On-device AI assistant", "summary": "Use the ChatGPT or Claude Code you already have as Deplao's AI assistant, no API key needed." },
@@ -16,10 +16,10 @@
     {
       "id": "io.github.babyvibe.fintrack",
       "name": "FinTrack",
-      "repo": "babyvibe/fintrack-deplao-plugin",
+      "repo": "babyvibe/fintrack-deplao-app",
       "summary": "Theo dõi thu chi và đối soát giao dịch ngay trong Deplao.",
-      "author": "babyvibe", "category": "finance", "minDeplaoVersion": "26.11.0",
-      "icon": "https://raw.githubusercontent.com/babyvibe/fintrack-deplao-plugin/main/icon.svg",
+      "author": "babyvibe", "category": "finance", "minDeplaoVersion": "26.12.2",
+      "icon": "https://raw.githubusercontent.com/babyvibe/fintrack-deplao-app/main/icon.svg",
       "i18n": {
         "en": { "summary": "Track income and expenses and reconcile transactions right inside Deplao." },
         "zh-CN": { "summary": "在 Deplao 中直接记录收支并核对交易。" }
